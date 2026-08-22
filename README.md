@@ -1,4 +1,4 @@
-# Data Analytics Project
+# Customer Behaviour Data Analytics Project
 
 ## Overview
 
